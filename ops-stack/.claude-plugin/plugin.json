@@ -1,0 +1,13 @@
+{
+  "name": "ops-stack",
+  "description": "pstack's rigor applied to scheduled agent routines instead of code: postmortems that end in a prompt or script edit, safe changes to shared prompts, run verification, and decision trails. Human approval gates stay in force.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Doug-Worksport"
+  },
+  "homepage": "https://github.com/Doug-Worksport/plugins/tree/main/ops-stack",
+  "repository": "https://github.com/Doug-Worksport/plugins",
+  "license": "MIT",
+  "keywords": ["ops-mode", "routines", "scheduled-tasks", "prompts", "pstack"],
+  "skills": "./skills/"
+}
